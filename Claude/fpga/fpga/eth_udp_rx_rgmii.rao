@@ -1,0 +1,558 @@
+<?xml version="1" encoding="UTF-8"?>
+<GAO_CONFIG>
+    <Version>3.0</Version>
+    <Mode>Standard</Mode>
+    <AoCore index="0" sample_clock="tx/fifo/clk_125Mhz" trig_type="0" storage_depth="1024" window_num="1" capture_amount="1024" implementation="0" trigger_pos="0" module_name="a_top" force_trigger_by_falling_edge="false" capture_init_data_enabled="false">
+        <SignalList>
+            <Bus capture_enable="true" name="rx/data_rd/data_1[7:0]">
+                <Signal>rx/data_rd/data_1[7]</Signal>
+                <Signal>rx/data_rd/data_1[6]</Signal>
+                <Signal>rx/data_rd/data_1[5]</Signal>
+                <Signal>rx/data_rd/data_1[4]</Signal>
+                <Signal>rx/data_rd/data_1[3]</Signal>
+                <Signal>rx/data_rd/data_1[2]</Signal>
+                <Signal>rx/data_rd/data_1[1]</Signal>
+                <Signal>rx/data_rd/data_1[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="rx/data_rd/data_2[7:0]">
+                <Signal>rx/data_rd/data_2[7]</Signal>
+                <Signal>rx/data_rd/data_2[6]</Signal>
+                <Signal>rx/data_rd/data_2[5]</Signal>
+                <Signal>rx/data_rd/data_2[4]</Signal>
+                <Signal>rx/data_rd/data_2[3]</Signal>
+                <Signal>rx/data_rd/data_2[2]</Signal>
+                <Signal>rx/data_rd/data_2[1]</Signal>
+                <Signal>rx/data_rd/data_2[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="rx/data_rd/data_3[7:0]">
+                <Signal>rx/data_rd/data_3[7]</Signal>
+                <Signal>rx/data_rd/data_3[6]</Signal>
+                <Signal>rx/data_rd/data_3[5]</Signal>
+                <Signal>rx/data_rd/data_3[4]</Signal>
+                <Signal>rx/data_rd/data_3[3]</Signal>
+                <Signal>rx/data_rd/data_3[2]</Signal>
+                <Signal>rx/data_rd/data_3[1]</Signal>
+                <Signal>rx/data_rd/data_3[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="rx/data_rd/data_4[7:0]">
+                <Signal>rx/data_rd/data_4[7]</Signal>
+                <Signal>rx/data_rd/data_4[6]</Signal>
+                <Signal>rx/data_rd/data_4[5]</Signal>
+                <Signal>rx/data_rd/data_4[4]</Signal>
+                <Signal>rx/data_rd/data_4[3]</Signal>
+                <Signal>rx/data_rd/data_4[2]</Signal>
+                <Signal>rx/data_rd/data_4[1]</Signal>
+                <Signal>rx/data_rd/data_4[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="rx/data_rd/data_5[7:0]">
+                <Signal>rx/data_rd/data_5[7]</Signal>
+                <Signal>rx/data_rd/data_5[6]</Signal>
+                <Signal>rx/data_rd/data_5[5]</Signal>
+                <Signal>rx/data_rd/data_5[4]</Signal>
+                <Signal>rx/data_rd/data_5[3]</Signal>
+                <Signal>rx/data_rd/data_5[2]</Signal>
+                <Signal>rx/data_rd/data_5[1]</Signal>
+                <Signal>rx/data_rd/data_5[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="trigger_data[15:0]">
+                <Signal>trigger_data[15]</Signal>
+                <Signal>trigger_data[14]</Signal>
+                <Signal>trigger_data[13]</Signal>
+                <Signal>trigger_data[12]</Signal>
+                <Signal>trigger_data[11]</Signal>
+                <Signal>trigger_data[10]</Signal>
+                <Signal>trigger_data[9]</Signal>
+                <Signal>trigger_data[8]</Signal>
+                <Signal>trigger_data[7]</Signal>
+                <Signal>trigger_data[6]</Signal>
+                <Signal>trigger_data[5]</Signal>
+                <Signal>trigger_data[4]</Signal>
+                <Signal>trigger_data[3]</Signal>
+                <Signal>trigger_data[2]</Signal>
+                <Signal>trigger_data[1]</Signal>
+                <Signal>trigger_data[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="tx/GMII_send_m0/state[3:0]">
+                <Signal>tx/GMII_send_m0/state[3]</Signal>
+                <Signal>tx/GMII_send_m0/state[2]</Signal>
+                <Signal>tx/GMII_send_m0/state[1]</Signal>
+                <Signal>tx/GMII_send_m0/state[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">tx/GMII_send_m0/cnt</Signal>
+            <Bus capture_enable="true" name="div[27:0]">
+                <Signal>div[27]</Signal>
+                <Signal>div[26]</Signal>
+                <Signal>div[25]</Signal>
+                <Signal>div[24]</Signal>
+                <Signal>div[23]</Signal>
+                <Signal>div[22]</Signal>
+                <Signal>div[21]</Signal>
+                <Signal>div[20]</Signal>
+                <Signal>div[19]</Signal>
+                <Signal>div[18]</Signal>
+                <Signal>div[17]</Signal>
+                <Signal>div[16]</Signal>
+                <Signal>div[15]</Signal>
+                <Signal>div[14]</Signal>
+                <Signal>div[13]</Signal>
+                <Signal>div[12]</Signal>
+                <Signal>div[11]</Signal>
+                <Signal>div[10]</Signal>
+                <Signal>div[9]</Signal>
+                <Signal>div[8]</Signal>
+                <Signal>div[7]</Signal>
+                <Signal>div[6]</Signal>
+                <Signal>div[5]</Signal>
+                <Signal>div[4]</Signal>
+                <Signal>div[3]</Signal>
+                <Signal>div[2]</Signal>
+                <Signal>div[1]</Signal>
+                <Signal>div[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">tx/GMII_send_m0/type_m</Signal>
+            <Bus capture_enable="true" name="tx/cnt_div[23:0]">
+                <Signal>tx/cnt_div[23]</Signal>
+                <Signal>tx/cnt_div[22]</Signal>
+                <Signal>tx/cnt_div[21]</Signal>
+                <Signal>tx/cnt_div[20]</Signal>
+                <Signal>tx/cnt_div[19]</Signal>
+                <Signal>tx/cnt_div[18]</Signal>
+                <Signal>tx/cnt_div[17]</Signal>
+                <Signal>tx/cnt_div[16]</Signal>
+                <Signal>tx/cnt_div[15]</Signal>
+                <Signal>tx/cnt_div[14]</Signal>
+                <Signal>tx/cnt_div[13]</Signal>
+                <Signal>tx/cnt_div[12]</Signal>
+                <Signal>tx/cnt_div[11]</Signal>
+                <Signal>tx/cnt_div[10]</Signal>
+                <Signal>tx/cnt_div[9]</Signal>
+                <Signal>tx/cnt_div[8]</Signal>
+                <Signal>tx/cnt_div[7]</Signal>
+                <Signal>tx/cnt_div[6]</Signal>
+                <Signal>tx/cnt_div[5]</Signal>
+                <Signal>tx/cnt_div[4]</Signal>
+                <Signal>tx/cnt_div[3]</Signal>
+                <Signal>tx/cnt_div[2]</Signal>
+                <Signal>tx/cnt_div[1]</Signal>
+                <Signal>tx/cnt_div[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="tx/fifo/state[4:0]">
+                <Signal>tx/fifo/state[4]</Signal>
+                <Signal>tx/fifo/state[3]</Signal>
+                <Signal>tx/fifo/state[2]</Signal>
+                <Signal>tx/fifo/state[1]</Signal>
+                <Signal>tx/fifo/state[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">tx/fifo/flag_full</Signal>
+            <Signal capture_enable="true">tx/fifo/Full</Signal>
+            <Signal capture_enable="true">tx/fifo/clk</Signal>
+            <Bus capture_enable="true" name="tx/data_digital[7:0]">
+                <Signal>tx/data_digital[7]</Signal>
+                <Signal>tx/data_digital[6]</Signal>
+                <Signal>tx/data_digital[5]</Signal>
+                <Signal>tx/data_digital[4]</Signal>
+                <Signal>tx/data_digital[3]</Signal>
+                <Signal>tx/data_digital[2]</Signal>
+                <Signal>tx/data_digital[1]</Signal>
+                <Signal>tx/data_digital[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">tx/fifo/data_clk_up</Signal>
+            <Signal capture_enable="true">tx/flag_full_4</Signal>
+            <Signal capture_enable="true">tx/fifo/full_4</Signal>
+            <Bus capture_enable="true" name="sin_data[15:0]">
+                <Signal>sin_data[15]</Signal>
+                <Signal>sin_data[14]</Signal>
+                <Signal>sin_data[13]</Signal>
+                <Signal>sin_data[12]</Signal>
+                <Signal>sin_data[11]</Signal>
+                <Signal>sin_data[10]</Signal>
+                <Signal>sin_data[9]</Signal>
+                <Signal>sin_data[8]</Signal>
+                <Signal>sin_data[7]</Signal>
+                <Signal>sin_data[6]</Signal>
+                <Signal>sin_data[5]</Signal>
+                <Signal>sin_data[4]</Signal>
+                <Signal>sin_data[3]</Signal>
+                <Signal>sin_data[2]</Signal>
+                <Signal>sin_data[1]</Signal>
+                <Signal>sin_data[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="pwm_tri_data[15:0]">
+                <Signal>pwm_tri_data[15]</Signal>
+                <Signal>pwm_tri_data[14]</Signal>
+                <Signal>pwm_tri_data[13]</Signal>
+                <Signal>pwm_tri_data[12]</Signal>
+                <Signal>pwm_tri_data[11]</Signal>
+                <Signal>pwm_tri_data[10]</Signal>
+                <Signal>pwm_tri_data[9]</Signal>
+                <Signal>pwm_tri_data[8]</Signal>
+                <Signal>pwm_tri_data[7]</Signal>
+                <Signal>pwm_tri_data[6]</Signal>
+                <Signal>pwm_tri_data[5]</Signal>
+                <Signal>pwm_tri_data[4]</Signal>
+                <Signal>pwm_tri_data[3]</Signal>
+                <Signal>pwm_tri_data[2]</Signal>
+                <Signal>pwm_tri_data[1]</Signal>
+                <Signal>pwm_tri_data[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="pinlv[32:0]">
+                <Signal>pinlv[32]</Signal>
+                <Signal>pinlv[31]</Signal>
+                <Signal>pinlv[30]</Signal>
+                <Signal>pinlv[29]</Signal>
+                <Signal>pinlv[28]</Signal>
+                <Signal>pinlv[27]</Signal>
+                <Signal>pinlv[26]</Signal>
+                <Signal>pinlv[25]</Signal>
+                <Signal>pinlv[24]</Signal>
+                <Signal>pinlv[23]</Signal>
+                <Signal>pinlv[22]</Signal>
+                <Signal>pinlv[21]</Signal>
+                <Signal>pinlv[20]</Signal>
+                <Signal>pinlv[19]</Signal>
+                <Signal>pinlv[18]</Signal>
+                <Signal>pinlv[17]</Signal>
+                <Signal>pinlv[16]</Signal>
+                <Signal>pinlv[15]</Signal>
+                <Signal>pinlv[14]</Signal>
+                <Signal>pinlv[13]</Signal>
+                <Signal>pinlv[12]</Signal>
+                <Signal>pinlv[11]</Signal>
+                <Signal>pinlv[10]</Signal>
+                <Signal>pinlv[9]</Signal>
+                <Signal>pinlv[8]</Signal>
+                <Signal>pinlv[7]</Signal>
+                <Signal>pinlv[6]</Signal>
+                <Signal>pinlv[5]</Signal>
+                <Signal>pinlv[4]</Signal>
+                <Signal>pinlv[3]</Signal>
+                <Signal>pinlv[2]</Signal>
+                <Signal>pinlv[1]</Signal>
+                <Signal>pinlv[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="duty[7:0]">
+                <Signal>duty[7]</Signal>
+                <Signal>duty[6]</Signal>
+                <Signal>duty[5]</Signal>
+                <Signal>duty[4]</Signal>
+                <Signal>duty[3]</Signal>
+                <Signal>duty[2]</Signal>
+                <Signal>duty[1]</Signal>
+                <Signal>duty[0]</Signal>
+            </Bus>
+        </SignalList>
+        <Triggers>
+            <Trigger index="0">
+                <SignalList>
+                    <Bus restorename="rx/data_rd/data_1[7:0]">
+                        <Signal>rx/data_rd/data_1[7]</Signal>
+                        <Signal>rx/data_rd/data_1[6]</Signal>
+                        <Signal>rx/data_rd/data_1[5]</Signal>
+                        <Signal>rx/data_rd/data_1[4]</Signal>
+                        <Signal>rx/data_rd/data_1[3]</Signal>
+                        <Signal>rx/data_rd/data_1[2]</Signal>
+                        <Signal>rx/data_rd/data_1[1]</Signal>
+                        <Signal>rx/data_rd/data_1[0]</Signal>
+                    </Bus>
+                    <Bus restorename="rx/data_rd/data_2[7:0]">
+                        <Signal>rx/data_rd/data_2[7]</Signal>
+                        <Signal>rx/data_rd/data_2[6]</Signal>
+                        <Signal>rx/data_rd/data_2[5]</Signal>
+                        <Signal>rx/data_rd/data_2[4]</Signal>
+                        <Signal>rx/data_rd/data_2[3]</Signal>
+                        <Signal>rx/data_rd/data_2[2]</Signal>
+                        <Signal>rx/data_rd/data_2[1]</Signal>
+                        <Signal>rx/data_rd/data_2[0]</Signal>
+                    </Bus>
+                    <Bus restorename="rx/data_rd/data_3[7:0]">
+                        <Signal>rx/data_rd/data_3[7]</Signal>
+                        <Signal>rx/data_rd/data_3[6]</Signal>
+                        <Signal>rx/data_rd/data_3[5]</Signal>
+                        <Signal>rx/data_rd/data_3[4]</Signal>
+                        <Signal>rx/data_rd/data_3[3]</Signal>
+                        <Signal>rx/data_rd/data_3[2]</Signal>
+                        <Signal>rx/data_rd/data_3[1]</Signal>
+                        <Signal>rx/data_rd/data_3[0]</Signal>
+                    </Bus>
+                    <Bus restorename="rx/data_rd/data_4[7:0]">
+                        <Signal>rx/data_rd/data_4[7]</Signal>
+                        <Signal>rx/data_rd/data_4[6]</Signal>
+                        <Signal>rx/data_rd/data_4[5]</Signal>
+                        <Signal>rx/data_rd/data_4[4]</Signal>
+                        <Signal>rx/data_rd/data_4[3]</Signal>
+                        <Signal>rx/data_rd/data_4[2]</Signal>
+                        <Signal>rx/data_rd/data_4[1]</Signal>
+                        <Signal>rx/data_rd/data_4[0]</Signal>
+                    </Bus>
+                    <Bus restorename="rx/data_rd/data_5[7:0]">
+                        <Signal>rx/data_rd/data_5[7]</Signal>
+                        <Signal>rx/data_rd/data_5[6]</Signal>
+                        <Signal>rx/data_rd/data_5[5]</Signal>
+                        <Signal>rx/data_rd/data_5[4]</Signal>
+                        <Signal>rx/data_rd/data_5[3]</Signal>
+                        <Signal>rx/data_rd/data_5[2]</Signal>
+                        <Signal>rx/data_rd/data_5[1]</Signal>
+                        <Signal>rx/data_rd/data_5[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="1">
+                <SignalList>
+                    <Bus restorename="trigger_data[15:0]">
+                        <Signal>trigger_data[15]</Signal>
+                        <Signal>trigger_data[14]</Signal>
+                        <Signal>trigger_data[13]</Signal>
+                        <Signal>trigger_data[12]</Signal>
+                        <Signal>trigger_data[11]</Signal>
+                        <Signal>trigger_data[10]</Signal>
+                        <Signal>trigger_data[9]</Signal>
+                        <Signal>trigger_data[8]</Signal>
+                        <Signal>trigger_data[7]</Signal>
+                        <Signal>trigger_data[6]</Signal>
+                        <Signal>trigger_data[5]</Signal>
+                        <Signal>trigger_data[4]</Signal>
+                        <Signal>trigger_data[3]</Signal>
+                        <Signal>trigger_data[2]</Signal>
+                        <Signal>trigger_data[1]</Signal>
+                        <Signal>trigger_data[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="2">
+                <SignalList>
+                    <Bus restorename="tx/GMII_send_m0/state[3:0]">
+                        <Signal>tx/GMII_send_m0/state[3]</Signal>
+                        <Signal>tx/GMII_send_m0/state[2]</Signal>
+                        <Signal>tx/GMII_send_m0/state[1]</Signal>
+                        <Signal>tx/GMII_send_m0/state[0]</Signal>
+                    </Bus>
+                    <Signal>tx/GMII_send_m0/cnt</Signal>
+                    <Bus restorename="div[27:0]">
+                        <Signal>div[27]</Signal>
+                        <Signal>div[26]</Signal>
+                        <Signal>div[25]</Signal>
+                        <Signal>div[24]</Signal>
+                        <Signal>div[23]</Signal>
+                        <Signal>div[22]</Signal>
+                        <Signal>div[21]</Signal>
+                        <Signal>div[20]</Signal>
+                        <Signal>div[19]</Signal>
+                        <Signal>div[18]</Signal>
+                        <Signal>div[17]</Signal>
+                        <Signal>div[16]</Signal>
+                        <Signal>div[15]</Signal>
+                        <Signal>div[14]</Signal>
+                        <Signal>div[13]</Signal>
+                        <Signal>div[12]</Signal>
+                        <Signal>div[11]</Signal>
+                        <Signal>div[10]</Signal>
+                        <Signal>div[9]</Signal>
+                        <Signal>div[8]</Signal>
+                        <Signal>div[7]</Signal>
+                        <Signal>div[6]</Signal>
+                        <Signal>div[5]</Signal>
+                        <Signal>div[4]</Signal>
+                        <Signal>div[3]</Signal>
+                        <Signal>div[2]</Signal>
+                        <Signal>div[1]</Signal>
+                        <Signal>div[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="3">
+                <SignalList>
+                    <Signal>tx/GMII_send_m0/type_m</Signal>
+                    <Bus restorename="tx/GMII_send_m0/state[3:0]">
+                        <Signal>tx/GMII_send_m0/state[3]</Signal>
+                        <Signal>tx/GMII_send_m0/state[2]</Signal>
+                        <Signal>tx/GMII_send_m0/state[1]</Signal>
+                        <Signal>tx/GMII_send_m0/state[0]</Signal>
+                    </Bus>
+                    <Bus restorename="tx/cnt_div[23:0]">
+                        <Signal>tx/cnt_div[23]</Signal>
+                        <Signal>tx/cnt_div[22]</Signal>
+                        <Signal>tx/cnt_div[21]</Signal>
+                        <Signal>tx/cnt_div[20]</Signal>
+                        <Signal>tx/cnt_div[19]</Signal>
+                        <Signal>tx/cnt_div[18]</Signal>
+                        <Signal>tx/cnt_div[17]</Signal>
+                        <Signal>tx/cnt_div[16]</Signal>
+                        <Signal>tx/cnt_div[15]</Signal>
+                        <Signal>tx/cnt_div[14]</Signal>
+                        <Signal>tx/cnt_div[13]</Signal>
+                        <Signal>tx/cnt_div[12]</Signal>
+                        <Signal>tx/cnt_div[11]</Signal>
+                        <Signal>tx/cnt_div[10]</Signal>
+                        <Signal>tx/cnt_div[9]</Signal>
+                        <Signal>tx/cnt_div[8]</Signal>
+                        <Signal>tx/cnt_div[7]</Signal>
+                        <Signal>tx/cnt_div[6]</Signal>
+                        <Signal>tx/cnt_div[5]</Signal>
+                        <Signal>tx/cnt_div[4]</Signal>
+                        <Signal>tx/cnt_div[3]</Signal>
+                        <Signal>tx/cnt_div[2]</Signal>
+                        <Signal>tx/cnt_div[1]</Signal>
+                        <Signal>tx/cnt_div[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="4">
+                <SignalList>
+                    <Bus restorename="tx/fifo/state[4:0]">
+                        <Signal>tx/fifo/state[4]</Signal>
+                        <Signal>tx/fifo/state[3]</Signal>
+                        <Signal>tx/fifo/state[2]</Signal>
+                        <Signal>tx/fifo/state[1]</Signal>
+                        <Signal>tx/fifo/state[0]</Signal>
+                    </Bus>
+                    <Signal>tx/fifo/flag_full</Signal>
+                    <Signal>tx/fifo/Full</Signal>
+                    <Signal>tx/fifo/clk</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="5">
+                <SignalList>
+                    <Bus restorename="tx/data_digital[7:0]">
+                        <Signal>tx/data_digital[7]</Signal>
+                        <Signal>tx/data_digital[6]</Signal>
+                        <Signal>tx/data_digital[5]</Signal>
+                        <Signal>tx/data_digital[4]</Signal>
+                        <Signal>tx/data_digital[3]</Signal>
+                        <Signal>tx/data_digital[2]</Signal>
+                        <Signal>tx/data_digital[1]</Signal>
+                        <Signal>tx/data_digital[0]</Signal>
+                    </Bus>
+                    <Signal>tx/fifo/data_clk_up</Signal>
+                    <Signal>tx/flag_full_4</Signal>
+                    <Signal>tx/fifo/full_4</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="6">
+                <SignalList>
+                    <Bus restorename="sin_data[15:0]">
+                        <Signal>sin_data[15]</Signal>
+                        <Signal>sin_data[14]</Signal>
+                        <Signal>sin_data[13]</Signal>
+                        <Signal>sin_data[12]</Signal>
+                        <Signal>sin_data[11]</Signal>
+                        <Signal>sin_data[10]</Signal>
+                        <Signal>sin_data[9]</Signal>
+                        <Signal>sin_data[8]</Signal>
+                        <Signal>sin_data[7]</Signal>
+                        <Signal>sin_data[6]</Signal>
+                        <Signal>sin_data[5]</Signal>
+                        <Signal>sin_data[4]</Signal>
+                        <Signal>sin_data[3]</Signal>
+                        <Signal>sin_data[2]</Signal>
+                        <Signal>sin_data[1]</Signal>
+                        <Signal>sin_data[0]</Signal>
+                    </Bus>
+                    <Bus restorename="pwm_tri_data[15:0]">
+                        <Signal>pwm_tri_data[15]</Signal>
+                        <Signal>pwm_tri_data[14]</Signal>
+                        <Signal>pwm_tri_data[13]</Signal>
+                        <Signal>pwm_tri_data[12]</Signal>
+                        <Signal>pwm_tri_data[11]</Signal>
+                        <Signal>pwm_tri_data[10]</Signal>
+                        <Signal>pwm_tri_data[9]</Signal>
+                        <Signal>pwm_tri_data[8]</Signal>
+                        <Signal>pwm_tri_data[7]</Signal>
+                        <Signal>pwm_tri_data[6]</Signal>
+                        <Signal>pwm_tri_data[5]</Signal>
+                        <Signal>pwm_tri_data[4]</Signal>
+                        <Signal>pwm_tri_data[3]</Signal>
+                        <Signal>pwm_tri_data[2]</Signal>
+                        <Signal>pwm_tri_data[1]</Signal>
+                        <Signal>pwm_tri_data[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="7">
+                <SignalList>
+                    <Bus restorename="pinlv[32:0]">
+                        <Signal>pinlv[32]</Signal>
+                        <Signal>pinlv[31]</Signal>
+                        <Signal>pinlv[30]</Signal>
+                        <Signal>pinlv[29]</Signal>
+                        <Signal>pinlv[28]</Signal>
+                        <Signal>pinlv[27]</Signal>
+                        <Signal>pinlv[26]</Signal>
+                        <Signal>pinlv[25]</Signal>
+                        <Signal>pinlv[24]</Signal>
+                        <Signal>pinlv[23]</Signal>
+                        <Signal>pinlv[22]</Signal>
+                        <Signal>pinlv[21]</Signal>
+                        <Signal>pinlv[20]</Signal>
+                        <Signal>pinlv[19]</Signal>
+                        <Signal>pinlv[18]</Signal>
+                        <Signal>pinlv[17]</Signal>
+                        <Signal>pinlv[16]</Signal>
+                        <Signal>pinlv[15]</Signal>
+                        <Signal>pinlv[14]</Signal>
+                        <Signal>pinlv[13]</Signal>
+                        <Signal>pinlv[12]</Signal>
+                        <Signal>pinlv[11]</Signal>
+                        <Signal>pinlv[10]</Signal>
+                        <Signal>pinlv[9]</Signal>
+                        <Signal>pinlv[8]</Signal>
+                        <Signal>pinlv[7]</Signal>
+                        <Signal>pinlv[6]</Signal>
+                        <Signal>pinlv[5]</Signal>
+                        <Signal>pinlv[4]</Signal>
+                        <Signal>pinlv[3]</Signal>
+                        <Signal>pinlv[2]</Signal>
+                        <Signal>pinlv[1]</Signal>
+                        <Signal>pinlv[0]</Signal>
+                    </Bus>
+                    <Bus restorename="duty[7:0]">
+                        <Signal>duty[7]</Signal>
+                        <Signal>duty[6]</Signal>
+                        <Signal>duty[5]</Signal>
+                        <Signal>duty[4]</Signal>
+                        <Signal>duty[3]</Signal>
+                        <Signal>duty[2]</Signal>
+                        <Signal>duty[1]</Signal>
+                        <Signal>duty[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="8"/>
+            <Trigger index="9"/>
+            <Trigger index="10"/>
+            <Trigger index="11"/>
+            <Trigger index="12"/>
+            <Trigger index="13"/>
+            <Trigger index="14"/>
+            <Trigger index="15"/>
+        </Triggers>
+        <MatchUnits>
+            <MatchUnit index="0" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="0000000000000000000000000000000000000000" value1="0000000000000000000000000000000000000000" trigger="0"/>
+            <MatchUnit index="1" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="0000000000000000" value1="0000000000000000" trigger="1"/>
+            <MatchUnit index="2" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="000000000000000000000000000000000" value1="000000000000000000000000000000000" trigger="2"/>
+            <MatchUnit index="3" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="00000000000000000000000000000" value1="00000000000000000000000000000" trigger="3"/>
+            <MatchUnit index="4" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="00000000" value1="00000000" trigger="4"/>
+            <MatchUnit index="5" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="00000000000" value1="00000000000" trigger="5"/>
+            <MatchUnit index="6" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="00000000000000000000000000000000" value1="00000000000000000000000000000000" trigger="6"/>
+            <MatchUnit index="7" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="00000000000000000000000000000000000000000" value1="00000000000000000000000000000000000000000" trigger="7"/>
+            <MatchUnit index="8" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="9" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="10" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="11" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="12" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="13" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="14" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="15" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+        </MatchUnits>
+        <Expressions type="Static">
+            <Expression>M0</Expression>
+            <Expression>M1</Expression>
+            <Expression>M2</Expression>
+            <Expression>M3</Expression>
+            <Expression>M4</Expression>
+            <Expression>M5</Expression>
+            <Expression>M6</Expression>
+            <Expression>M7</Expression>
+        </Expressions>
+    </AoCore>
+    <GAO_ID>1000011011101110</GAO_ID>
+</GAO_CONFIG>
